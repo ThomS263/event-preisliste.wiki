@@ -10,6 +10,16 @@
 
 Artikel unterstützen Kategorien, Beschreibung, Europreis, Allergene, Kennzeichnungen wie `vegan` und einen Ausverkauft-Status. Deutsche und englische Bezeichnungen können getrennt gepflegt werden.
 
+## Standbetreiber und Rollen
+
+Administratoren können für jeden Stand ein eigenes Betreiberkonto anlegen. Ein Betreiber meldet sich auf derselben Loginseite mit Benutzername und Passwort an, sieht danach aber ausschließlich den zugewiesenen Stand. Er darf dort Öffnungsstatus, Preise und Ausverkauft-Status ändern. Events, andere Stände, Konten, Sicherungen und globale Einstellungen bleiben gesperrt. Konten können deaktiviert, mit einem neuen Passwort versehen oder gelöscht werden.
+
+## Artikelbilder, Preisverlauf und Statistik
+
+- Pro Artikel kann ein PNG-, JPEG- oder WebP-Bild hochgeladen werden. Der Server prüft Dateityp und Pixelgrenzen und speichert eine optimierte WebP-Version.
+- Jede Preisänderung wird mit altem Preis, neuem Preis, Zeitpunkt und Rolle protokolliert. Der Verlauf erscheint in der Verwaltung.
+- Ein öffentlicher Eventbesuch wird höchstens einmal pro Sitzung, Kalendertag und Event gezählt. Dabei werden keine IP-Adressen oder Gerätekennungen gespeichert.
+
 ## Interaktiver Lageplan
 
 1. Die Veranstaltung in der Verwaltung öffnen.

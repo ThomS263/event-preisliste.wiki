@@ -2,7 +2,8 @@
 
 Event-Preisliste ist eine selbst gehostete, mobilfreundliche Preisliste für Adventmärkte, Feuerwehrfeste, Vereinsfeste und andere Veranstaltungen. Für jedes Event entstehen eine öffentliche Seite, Standansichten, QR-Codes und optional ein interaktiver Lageplan.
 
-- **Aktuelle Version:** 1.1.0
+- **Aktuelle Version:** 1.2.0
+- [Gemeinsame Projektübersicht](https://thoms263.github.io/)
 - [Live-Sandbox mit Beispieldaten](https://thoms263.github.io/event-preisliste/)
 - [Quellcode und Releases](https://github.com/ThomS263/event-preisliste)
 - [Offizielle HACS-Aufnahme](https://github.com/hacs/default/pull/15143)
@@ -21,10 +22,12 @@ Event-Preisliste ist eine selbst gehostete, mobilfreundliche Preisliste für Adv
 - CSV-Import/-Export, ZIP-Backup und automatische Sicherungen
 - Installierbare PWA mit für Handys optimierter Oberfläche
 - Nur lesbare Home-Assistant-Integration über HACS
+- Eingeschränkte Standbetreiberkonten, die ausschließlich den zugewiesenen Stand bearbeiten
+- Artikelbilder, nachvollziehbarer Preisverlauf und datensparsame Besucherstatistik ohne IP-Speicherung
 
 ## Schnellstart mit CasaOS
 
-1. [CasaOS-YAML für Version 1.1.0](https://raw.githubusercontent.com/ThomS263/event-preisliste/v1.1.0/Apps/EventPreisliste/docker-compose.yml) vollständig kopieren.
+1. [CasaOS-YAML für Version 1.2.0](https://raw.githubusercontent.com/ThomS263/event-preisliste/v1.2.0/Apps/EventPreisliste/docker-compose.yml) vollständig kopieren.
 2. In CasaOS **App Store → Custom Install → Import** öffnen.
 3. YAML einfügen und installieren.
 4. Die Kachel auf Port `8090` öffnen und beim ersten Start ein Adminpasswort festlegen.

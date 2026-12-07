@@ -2,7 +2,7 @@
 
 ## CasaOS
 
-1. [Importdatei öffnen](https://raw.githubusercontent.com/ThomS263/event-preisliste/v1.1.0/Apps/EventPreisliste/docker-compose.yml) und vollständig kopieren.
+1. [Importdatei öffnen](https://raw.githubusercontent.com/ThomS263/event-preisliste/v1.2.0/Apps/EventPreisliste/docker-compose.yml) und vollständig kopieren.
 2. In CasaOS **App Store → Custom Install → Import** wählen.
 3. YAML einfügen und installieren.
 4. Optional `EVENT_PUBLIC_URL` auf eine öffentlich erreichbare HTTPS-Adresse setzen.
