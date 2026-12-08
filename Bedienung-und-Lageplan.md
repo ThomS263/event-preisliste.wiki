@@ -33,3 +33,9 @@ Gäste können die Punkte anschließend antippen und direkt zur jeweiligen Stand
 ## QR-Codes
 
 Der Event-QR-Code verwendet `EVENT_PUBLIC_URL`. Vor dem Drucken immer mit einem Handy testen, das nicht mit dem Server-WLAN verbunden ist. Für einzelne Stände können eigene QR-Codes und Schilder erzeugt werden.
+
+## Kassenmodus, Offline und Druck
+
+Im Kassenmodus werden Artikel angetippt, Mengen angepasst und die Gesamtsumme berechnet. Es werden keine Zahlungsdaten erfasst oder verarbeitet. Zeitfenster steuern automatisch, ob Frühstücks-, Mittags- oder Abendangebote sichtbar sind.
+
+Die Besucheransicht hält zuletzt geladene Preislisten und den Lageplan für schwache Verbindungen im Browsercache bereit. Für Papierausgaben gibt es eine eventweite A4-Preisübersicht sowie ein QR-Plakat pro Stand. Der vollständige CSV-Import und -Export enthält deutsche und englische Texte, Sichtbarkeit, Ausverkauft-Status und Zeitfenster.
